@@ -1,37 +1,25 @@
 ---
-title: "About"
+title: "サイトについて"
 description: "A bit about me and this blog."
 ---
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+こんにちは 弊ブログへようこそ。  
+愛媛大学　c.s.r所属　**かぼす**と申します。  
+どうぞよしなに  
 
-![Astro Paper](@/assets/images/astropaper-og.jpg)
+弊ブログはサークルにまつわる創作のモチベ維持、ブログに対する造詣を深めるなどの目的を持って設立されました。投稿の維持は大変ですが、頑張ります。
 
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
+### 投稿内容
+以下について投稿できればと思います。
+- ゲーム制作の進捗報告(毎週日曜日に更新)
+- 創作、ゲームのプレイ記録など
+- その他大学・サークルにまつわる出来事に対する雑記
 
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
+### あらまし
 
-## Features
 
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
-
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
-
-and so much more.
-
-## Show your support
-
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
-
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
-
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
-
-Kyay zuu! 🙏🏼
+| 日時 | 出来事 |
+| --- | --- |
+| 2026年11月中頃 | 学祭で皆さんの作品に感化され、来年に向けてゲーム制作を始めることを決意。しかし、一年もゲーム制作のモチベが続くはずがない...   |
+| 〃 | そこで週一で進捗を報告する場を設けることでモチベを維持しようと画策。弊ブログを設立  |
+| 今 | 今に至る |
