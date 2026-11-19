@@ -23,14 +23,14 @@ export default defineAstroPaperConfig({
     showBackButton: true,
     editPost: {
       enabled: false,
-      url: "https://github.com/satnaing/astro-paper/edit/main/",
+      //url: "https://github.com/satnaing/astro-paper/edit/main/",
     },
     search: "pagefind",
     toc: true,
   },
   socials: [
     { name: "github",   url: "https://github.com/satnaing/astro-paper" },
-    { name: "x",        url: "https://x.com/username" },
+    { name: "x",        url: "https://x.com/ka_b0su" },
     { name: "marshmallow", url: "https://marshmallow-qa.com/bckboj5m61merh1"},
     //{ name: "linkedin", url: "https://www.linkedin.com/in/username/" },
     //{ name: "mail",     url: "mailto:yourmail@gmail.com" },
