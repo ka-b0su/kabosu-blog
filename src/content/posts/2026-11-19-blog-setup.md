@@ -1,5 +1,4 @@
 ---
-author: 
 pubDatetime: 2026-11-19T18:36:26.000+09:00
 modDatetime: 
 title: ブログ開設に際して
@@ -7,7 +6,7 @@ featured: false
 draft: false
 tags:
   - ブログ
-description: 
+description: ブログを構築するときにしたことを残しておきます。
 ---
 ブログ開設に際してしたことをまとめておきます
 ### Astro
