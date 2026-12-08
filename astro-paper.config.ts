@@ -2,7 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://astro-paper.pages.dev/",
+    url: "https://kabosu-blog.pages.dev/",
     title: "kabosu-blog",
     description: "主に創作、ゲームについて語るブログ",
     author: "kabosu",
