@@ -29,6 +29,7 @@ export default defineAstroPaperConfig({
     toc: true,
   },
   socials: [
+    { name: "csrwiki", url: "https://ehime-u-csr.sakura.ne.jp/wiki/doku.php?id=member:%E3%81%8B%E3%81%BC%E3%81%99"},
     { name: "github",   url: "https://github.com/satnaing/astro-paper" },
     { name: "x",        url: "https://x.com/ka_b0su" },
     { name: "marshmallow", url: "https://marshmallow-qa.com/bckboj5m61merh1"},

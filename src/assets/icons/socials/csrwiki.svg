@@ -1,0 +1,42 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<!-- 外枠の円 -->
+<circle cx="12" cy="12" r="11" stroke-linecap="round" stroke="currentColor"/>
+
+<!-- Rの右上の丸いカーブ-->
+<path d="M16.5 5.38468C18.6128 6.82466 20 9.25033 20 12" stroke-linecap="round" stroke="currentColor"/>
+
+<!-- Sの一番下の底カーブ-->
+<path d="M9 19.4185C9.92643 19.7935 10.9391 20 12 20C12.6906 20 13.3608 19.9125 14 19.748" stroke-linecap="round" stroke="currentColor"/>
+
+<!-- 左側のC -->
+<path d="M7 5.7592C5.17107 7.22532 4 9.47818 4 12.0046C4 14.531 5.17107 16.7838 7 18.25" stroke-linecap="round" stroke="currentColor"/>
+
+
+<!-- Sの一番上の天井カーブ -->
+<path d="M14 4.25203C13.3608 4.08751 12.6906 4 12 4C10.9421 4 9 4.20536 9.00774 4.57839" stroke-linecap="round" stroke="currentColor"/>
+
+<!-- Sの真ん中の横棒-->
+<path d="M9 12H14" stroke-linecap="round" stroke="currentColor"/>
+
+<!-- Rの真ん中の横棒-->
+<path d="M16.5 12H20" stroke-linecap="round" stroke="currentColor"/>
+
+<!-- Sの左上の縦棒-->
+<path d="M9 4.58V12" stroke-linecap="round" stroke="currentColor"/>
+
+<!-- Sの左下の縦棒-->
+<path d="M9 15V19.42" stroke-linecap="round" stroke="currentColor"/>
+
+<!-- Sの右上の縦棒-->
+<path d="M14 4.25V9" stroke-linecap="round" stroke="currentColor"/>
+
+<!-- Sの右下の縦棒-->
+<path d="M14 12V19.75" stroke-linecap="round" stroke="currentColor"/>
+
+<!-- Rの縦棒-->
+<path d="M16.5 5.38V18.5" stroke-linecap="round" stroke="currentColor"/>
+
+
+<path d="M16.5 12.5L18.9237 15.8932" stroke-linecap="round" stroke="currentColor"/>
+</svg>
