@@ -9,14 +9,117 @@ import Footer from "@/components/Footer.astro";
   <Header/>
   <Main pageTitle="ハングマン">
     <!-- ここにhtmlを書く -->
+    <div id="wordDisplay"></div>
+    <div id="guessedDisplay"></div>
+    <div id="statusDisplay"></div>
+    <button id="nextBtn"  type="button">次の単語へ</button>
   </Main>
   <Footer/>
 </Layout>
 
 <style>
   /*ここにcssを書く*/
+  #wordDisplay{
+    display: flex;
+    justify-content: center;
+    font-size: clamp(48px, 10vw, 76.8px);
+  }
+  #nextBtn{
+    display: flex;
+    transition: background-color 0.2s;
+    border: 2px solid var(--accent); /* 太さ・線種・色 */
+    margin-top: 1rem;
+    margin-left: 1rem;
+    padding: 0.5rem 1rem; /* 内側の余白 */
+    border-radius: 8px; /* 角丸にしたい場合 */
+    background-color: transparent; /* 背景なし */
+  }
+  #nextBtn:hover{
+    color: var(--accent);
+  }
 </style>
 
 <script>
   //ここにjavascriptを書く
+  const WORD_LIST = ["apple", "banana", "cherry", "dragon", "galaxy"];
+  const MAX_MISTAKES = 6;
+
+  let remainingWords: string[] = [...WORD_LIST];
+  let currentWord = "";
+  let guessedLetters: string[] = [];
+  let mistakes = 0;
+  let isRoundOver = false;
+
+  const wordDisplay = document.getElementById("wordDisplay");
+  const guessedDisplay = document.getElementById("guessedDisplay");
+  const statusDisplay = document.getElementById("statusDisplay");
+  const nextBtn = document.getElementById("nextBtn");
+
+  function startRound() {
+    if (remainingWords.length === 0) {
+      remainingWords = [...WORD_LIST];
+    }
+
+    const index = Math.floor(Math.random() * remainingWords.length);
+    currentWord = remainingWords.splice(index, 1)[0];
+    guessedLetters = [];
+    mistakes = 0;
+    isRoundOver = false;
+
+    statusDisplay.textContent = `残りミス可能回数: ${MAX_MISTAKES}`;
+    render();
+  }
+
+  function getMaskedWord() {
+    return currentWord
+    .split("")
+    .map((char) => {
+      if (char === " ") return " ";
+      return guessedLetters.includes(char) ? char.toUpperCase() : "_";
+    })
+    .join(" ");
+  }
+
+  function render() {
+    wordDisplay.textContent = getMaskedWord();
+    guessedDisplay.textContent = `入力済み: ${guessedLetters.map((c) => c.toUpperCase()).sort().join(" ")}`;
+  }
+
+  function handleGuess(rawChar) {
+    if (isRoundOver) return;
+
+    const char = rawChar.toLowerCase();
+    if (!/^[a-z]$/.test(char)) return;
+    if (guessedLetters.includes(char)) return;
+
+    guessedLetters.push(char);
+
+    if (!currentWord.includes(char)) {
+      mistakes += 1;
+    }
+
+    const hasWon = currentWord
+    .split("")
+    .every((c) => c === " " || guessedLetters.includes(c));
+
+    if (hasWon) {
+      isRoundOver = true;
+      statusDisplay.textContent = "クリア！おめでとうございます。";
+    } else if (mistakes >= MAX_MISTAKES) {
+      isRoundOver = true;
+      statusDisplay.textContent = `ゲームオーバー！正解は「${currentWord.toUpperCase()}」でした。`;
+    } else {
+      statusDisplay.textContent = `残りミス可能回数: ${MAX_MISTAKES - mistakes}`;
+    }
+
+    render();
+  }
+
+  document.addEventListener("keyup", (event) => {
+    handleGuess(event.key);
+  });
+
+  nextBtn.addEventListener("click", startRound);
+
+  startRound();
 </script>
