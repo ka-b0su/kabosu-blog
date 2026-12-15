@@ -65,9 +65,10 @@ import Footer from "@/components/Footer.astro";
     guessedLetters = [];
     mistakes = 0;
     isRoundOver = false;
-
+    if (statusDisplay) {
     statusDisplay.textContent = `残りミス可能回数: ${MAX_MISTAKES}`;
     render();
+    }    
   }
 
   function getMaskedWord() {
@@ -81,12 +82,17 @@ import Footer from "@/components/Footer.astro";
   }
 
   function render() {
-    wordDisplay.textContent = getMaskedWord();
-    guessedDisplay.textContent = `入力済み: ${guessedLetters.map((c) => c.toUpperCase()).sort().join(" ")}`;
+    if(wordDisplay){
+      wordDisplay.textContent = getMaskedWord();
+    }
+    if(guessedDisplay){
+      guessedDisplay.textContent = `入力済み: ${guessedLetters.map((c) => c.toUpperCase()).sort().join(" ")}`;
+    }
   }
 
-  function handleGuess(rawChar) {
+  function handleGuess(rawChar: string) {
     if (isRoundOver) return;
+    if (!statusDisplay) return; 
 
     const char = rawChar.toLowerCase();
     if (!/^[a-z]$/.test(char)) return;
@@ -119,7 +125,8 @@ import Footer from "@/components/Footer.astro";
     handleGuess(event.key);
   });
 
-  nextBtn.addEventListener("click", startRound);
-
+  if(nextBtn){
+    nextBtn.addEventListener("click", startRound);
+  }
   startRound();
 </script>
